@@ -40,6 +40,7 @@ export const DRONE: Record<string, { status: DroneStatus; note: string }> = {
   '檜意森活村': { status: 'no', note: 'Central Chiayi is mostly a red (no-fly) zone.' },
   '阿里山森林鐵路北門車站': { status: 'no', note: 'Central Chiayi red zone.' },
   '嘉義市立美術館': { status: 'no', note: 'Central Chiayi red zone.' },
+  '茶雲居 Tea Cloud Guest House': { status: 'ok', note: 'Tea terraces and mountain ridges around Shizhuo — one of the best drone areas of the trip, especially at sunset over the clouds. Check the CAA map first and stay away from the tea pickers.' },
   '嵩茂渡假中心': { status: 'ok', note: 'Tea terraces and mountain ridges around Shizhuo — one of the best drone areas of the trip, especially at sunset over the clouds. Check the CAA map first and stay away from the tea pickers.' },
   '霧之道 石棹': { status: 'ok', note: 'Fly over the tea terraces next to the trail, not over walkers. Sunset is the time.' },
   '奮起湖 杉林步道': { status: 'no', note: 'Dense forest — no line of sight.' },

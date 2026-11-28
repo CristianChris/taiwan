@@ -154,7 +154,7 @@ export const daysV2: Day[] = [
     title: 'Chiayi City → Shizhuo tea trails & sunset',
     area: 'Guguan → Chiayi City → Shizhuo / Leye tea country (≈1,300 m)',
     summary:
-      "Drive south to Chiayi for turkey rice and the Japanese-era timber district (Hinoki Village, Beimen station of the Alishan railway). In the afternoon climb Highway 18 into the tea country around Shizhuo, check in at 嵩茂渡假中心 and walk the tea trails for a panoramic sunset over the tea terraces.",
+      "Drive south to Chiayi for turkey rice and the Japanese-era timber district (Hinoki Village, Beimen station of the Alishan railway). In the afternoon climb Highway 18 into the tea country around Shizhuo, check in at Tea Cloud Guest House (茶雲居) and walk the tea trails for a panoramic sunset over the tea terraces.",
     heads_up: '≈3h30 of driving in total. Fill the tank in Chiayi — few petrol stations up in the mountains. Sunset ≈17:10; be on the trail by 16:30.',
     stops: [
       {
@@ -201,27 +201,28 @@ export const daysV2: Day[] = [
       },
       {
         time: '16:00',
-        title: 'Check in at 嵩茂渡假中心 (not booked yet)',
-        details: 'Up Highway 18 into the tea country. Drop the bags and head straight out to the tea trails.',
-        map: '嵩茂渡假中心',
-        at: [23.4711, 120.7064],
-        getThere: { mode: 'car', how: 'Hwy 159 → Hwy 18 (Alishan Hwy) east → Shizhuo', duration: '≈1h15 (≈50 km)', from: 'Chiayi Station', to: '嵩茂渡假中心' },
+        title: 'Check in at Tea Cloud Guest House (茶雲居)',
+        details: 'Up Highway 18 into the tea country. Check-in is from 15:00 (until 22:00). Drop the bags, park in the free guest car park and head straight out to the tea trails.',
+        map: '茶雲居 Tea Cloud Guest House',
+        at: [23.4735, 120.703],
+        booked: true,
+        getThere: { mode: 'car', how: 'Hwy 159 → Hwy 18 (Alishan Hwy) east → Shizhuo', duration: '≈1h15 (≈50 km)', from: 'Chiayi Station', to: '茶雲居 Tea Cloud Guest House' },
       },
       {
         time: '16:30',
         title: 'Shizhuo tea trails & sunset (霧之道 · 茶之道)',
         details:
-          'A network of short trails right next to the hotel: the Mist Trail through cedar forest, and the Tea Trail between tea terraces with wide views over the mountains. Sunset ≈17:10 over the tea fields; clouds often roll in below you.',
+          'A network of short trails close to the guest house: the Mist Trail through cedar forest, and the Tea Trail between tea terraces with wide views over the mountains. Sunset ≈17:10 over the tea fields; clouds often roll in below you.',
         map: '霧之道 石棹',
         at: [23.474, 120.7027],
-        getThere: { mode: 'walk', how: 'Walk from the hotel', duration: '≈5–10 min' },
+        getThere: { mode: 'walk', how: 'Walk or a short drive from the guest house (ask your host for the nearest trailhead)', duration: '≈5–10 min' },
       },
       {
         time: '18:00',
-        title: 'Dinner at the hotel or in Shizhuo',
-        details: 'Mountain vegetables, bamboo shoots and tea dishes. Shizhuo is tiny, so ask the hotel what is open.',
-        map: '嵩茂渡假中心',
-        at: [23.4711, 120.7064],
+        title: 'Dinner in Shizhuo',
+        details: 'Mountain vegetables, bamboo shoots and tea dishes. Shizhuo is tiny and closes early, so ask your host what is open (or eat before 19:00).',
+        map: '茶雲居 Tea Cloud Guest House',
+        at: [23.4735, 120.703],
       },
     ],
     alternatives: [
@@ -229,14 +230,14 @@ export const daysV2: Day[] = [
       'Running late from Chiayi? Skip the museum and go straight up after Beimen station.',
     ],
     stay: {
-      name: '嵩茂渡假中心 (Song Mao resort)',
-      map: '嵩茂渡假中心',
-      at: [23.4711, 120.7064],
-      address: 'Leye Village, Alishan Township, Chiayi County (Shizhuo area)',
-      note: 'NOT BOOKED YET. This is the planned hotel: in the tea country at ≈1,300 m, steps from the Mist Trail and the tea terraces, with Saiji Tea House next door. Book it soon, or pick another stay in Shizhuo or Fenqihu.',
+      name: 'Tea Cloud Guest House (茶雲居)',
+      map: '茶雲居 Tea Cloud Guest House',
+      at: [23.4735, 120.703],
+      address: 'No. 116-2, Leye Village, Alishan Township, Chiayi County (Shizhuo tea area) · 嘉義縣阿里山鄉樂野村116-2號',
+      note: 'Small guest house in the Shizhuo tea country, on the mountainside above Fenqihu, rated 9.4/10 on travel4u (179 reviews). Free self-parking. Check-in 15:00–22:00 (front desk 08:00–22:00). Bring cash: they take a cash deposit.',
+      booked: true,
       checkIn: '15:00',
       checkOut: '11:00',
-      timesGuess: true,
     },
   },
   // ── Day 3 ──
@@ -245,7 +246,7 @@ export const daysV2: Day[] = [
     title: 'Fenqihu → Saiji Tea House → Alishan must-sees',
     area: 'Shizhuo → Fenqihu → Alishan Forest Recreation Area (≈2,200 m)',
     summary:
-      'Morning in Fenqihu: the old street, the railway garage and two short forest trails. Lunch at Saiji Tea House on the way back past the hotel, then up to Alishan for the giant-tree trails, Sister Ponds and sunset at Zhaoping. Collect tomorrow’s sunrise-train ticket today.',
+      'Morning in Fenqihu: the old street, the railway garage and two short forest trails. Lunch at Saiji Tea House back in Shizhuo, then up to Alishan for the giant-tree trails, Sister Ponds and sunset at Zhaoping. Collect tomorrow’s sunrise-train ticket today.',
     heads_up:
       'Collect your sunrise-train ticket today (Alishan station counter or a 7-Eleven ibon) — the train leaves before the ticket office opens. Early night: the alarm is ≈04:30.',
     stops: [
@@ -256,7 +257,7 @@ export const daysV2: Day[] = [
           'Mountain village halfway up the Alishan Forest Railway: old street, the steam-locomotive garage, the famous railway bento (奮起湖便當) and square doughnuts. Park in the paid car park above the village.',
         map: 'Fenqihu Station',
         at: [23.5053, 120.6951],
-        getThere: { mode: 'car', how: 'County Rd 169 to Fenqihu', duration: '≈25 min', from: '嵩茂渡假中心', to: 'Fenqihu Station' },
+        getThere: { mode: 'car', how: 'County Rd 169 to Fenqihu', duration: '≈25 min', from: '茶雲居 Tea Cloud Guest House', to: 'Fenqihu Station' },
       },
       {
         time: '10:00',
@@ -271,7 +272,7 @@ export const daysV2: Day[] = [
         time: '12:15',
         title: 'Lunch: Saiji Tea House',
         details:
-          'Tea house with tea-farm views next to your Day 2 hotel (4.3★). Tea meals and a pot of Alishan high-mountain oolong. If it is closed or busy, eat the railway bento in Fenqihu instead.',
+          'Tea house with tea-farm views in Shizhuo, near your Day 2 guest house (4.3★). Tea meals and a pot of Alishan high-mountain oolong. If it is closed or busy, eat the railway bento in Fenqihu instead.',
         map: 'Saiji Tea House',
         at: [23.4715, 120.705],
         optional: true,

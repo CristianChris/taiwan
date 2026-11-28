@@ -92,6 +92,10 @@ export const about: Record<string, About> = {
     about: 'A 1936 tobacco and alcohol office restored into a bright art museum with a café, focusing on Chiayi’s painters.',
     good: ['Museums in Taiwan are usually closed on Mondays — 29 Nov is a Sunday, so it should be open.'],
   },
+  '茶雲居 Tea Cloud Guest House': {
+    name: 'Tea Cloud Guest House (茶雲居)',
+    about: 'A small family-run guest house (minsu) in Leye village in the Shizhuo tea area, on the mountainside above Fenqihu, with views over the tea terraces. Rated 9.4/10 on travel4u from 179 reviews. Free self-parking; check-in 15:00–22:00, check-out 11:00.',
+  },
   '嵩茂渡假中心': {
     name: '嵩茂渡假中心 (Song Mao resort)',
     rating: 3.1,

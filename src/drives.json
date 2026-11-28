@@ -97,14 +97,14 @@
   {
     "id": "chiayi-shizhuo",
     "day": "2026-11-29",
-    "label": "Chiayi → Shizhuo (嵩茂)",
+    "label": "Chiayi → Shizhuo (Tea Cloud Guest House)",
     "from": [
       23.4768,
       120.4407
     ],
     "to": [
-      23.4711,
-      120.7064
+      23.4735,
+      120.703
     ],
     "roads": "Hwy 159 → Hwy 18 east",
     "km": 50,
@@ -118,8 +118,8 @@
     "day": "2026-11-30",
     "label": "Shizhuo → Fenqihu",
     "from": [
-      23.4711,
-      120.7064
+      23.4735,
+      120.703
     ],
     "to": [
       23.5053,

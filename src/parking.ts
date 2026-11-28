@@ -98,6 +98,13 @@ export const PARKING: Record<string, Parking> = {
     price: 'about NT$30 per hour',
     pay: MACHINE,
   },
+  '茶雲居 Tea Cloud Guest House': {
+    name: 'Tea Cloud Guest House, free self-parking',
+    at: [23.4735, 120.703],
+    price: 'Free for guests',
+    pay: 'Nothing to pay.',
+    note: 'Map pin is approximate: to drive there, use the 📍 Map link on the stop, which searches for the guest house itself.',
+  },
   '嵩茂渡假中心': {
     name: '嵩茂渡假中心, guest parking',
     at: [23.4711, 120.7064],
@@ -112,7 +119,7 @@ export const PARKING: Record<string, Parking> = {
     at: [23.4714559, 120.7049511],
     price: 'Usually free for customers',
     pay: 'Nothing to pay. Ask the staff where to leave the car.',
-    note: 'Next door to 嵩茂: you can also leave the car at the hotel.',
+    note: 'Small roadside spaces; ask the staff.',
   },
   'Alishan Station': DENGSHAN,
   'Ali-Shan Dengshan Hotel': DENGSHAN,
