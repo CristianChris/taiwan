@@ -80,6 +80,7 @@ export const DRONE: Record<string, { status: DroneStatus; note: string; refs?: D
   'Xuanguang Temple': { status: 'no', note: 'Busy pier and temple on Sun Moon Lake — don’t fly.' },
   'Sun Moon Lake Ropeway': { status: 'no', note: 'Never fly near cable cars.' },
   'Ming Yue Hu Lakeview BnB Sun Moon Lake': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
+  '阿將的家23咖啡館': { status: 'no', note: 'The café does not allow drones.' },
   'Ita Thao Pier': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
   'Ita Thao Night Market': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
 };

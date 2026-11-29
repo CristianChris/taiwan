@@ -61,6 +61,10 @@ export const about: Record<string, About> = {
     name: '澄石享自在 (Beitun, Taichung)',
     about: 'A restaurant in the hills of Beitun District, east Taichung, at 東山路二段民興巷207-5號, Mingde Village. We stopped here for lunch on 29 Nov 2026 and loved it.',
   },
+  '阿將的家23咖啡館': {
+    name: 'Ajang Home 23 coffee (阿將的家23咖啡館)',
+    about: 'A café run by a Tsou family in stone houses among the Leye tea gardens (四鄰129-6號, Leye Village, Alishan). Known for the tea-garden views, Alishan oolong, cold-brew and siphon coffee and black-sugar rice pancakes. No full meals. Entry NT$290 per person, waived with a drink; queue tickets, no reservations; 1.5-hour limit.',
+  },
   'Dragon Valley Hotel': {
     name: 'Dragon Valley Hotel & Paradise (龍谷大飯店)',
     q: 'Dragon Valley Hotel Guguan',
