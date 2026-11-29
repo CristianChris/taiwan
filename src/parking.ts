@@ -130,6 +130,7 @@ export const PARKING: Record<string, Parking> = {
   },
   'Alishan Station': DENGSHAN,
   'Ali-Shan Dengshan Hotel': DENGSHAN,
+  'Ming Yue Hu Lakeview BnB Sun Moon Lake': { ...ITA_THAO, note: 'Ask the B&B first: if they have parking, use it. Otherwise use this public car park, a short walk away.' },
   'Ita Thao Pier': ITA_THAO,
   'Ita Thao Night Market': ITA_THAO,
   'Sun Moon Lake Ropeway': {

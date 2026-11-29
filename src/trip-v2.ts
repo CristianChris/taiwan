@@ -373,11 +373,11 @@ export const daysV2: Day[] = [
       },
       {
         time: '14:15',
-        title: 'Check in at Ita Thao',
-        details: 'Not booked yet — see the hotel ideas in the "Tonight" card below. Most have parking.',
-        map: 'Ita Thao Night Market',
+        title: 'Check in at Ming Yue Hu Lakeview BnB',
+        details: 'Booked. Usual check-in is 15:00: if the room is not ready yet, leave the bags (and ask where to park), then go out to the ropeway.',
+        map: 'Ming Yue Hu Lakeview BnB Sun Moon Lake',
         at: [23.8481, 120.9306],
-        guess: true,
+        booked: true,
       },
       {
         time: '14:45',
@@ -408,14 +408,15 @@ export const daysV2: Day[] = [
       'Prefer bigger roads? Hwy 18 back to Chiayi, then Freeway 3 → Freeway 6 to the lake (≈3h, easier, fewer curves).',
     ],
     stay: {
-      name: 'Hotel in Ita Thao (to book)',
-      map: 'Ita Thao Night Market',
+      name: 'Ming Yue Hu Lakeview BnB (Ita Thao, Sun Moon Lake)',
+      address: 'No. 11, Shuishalian St (水沙連街), Ita Thao, Yuchi Township, Nantou 555',
+      map: 'Ming Yue Hu Lakeview BnB Sun Moon Lake',
       at: [23.8481, 120.9306],
+      booked: true,
       checkIn: '15:00',
       checkOut: '11:00',
       timesGuess: true,
-      note:
-        'Ideas near the old street (Google ratings, 24 Nov): Wyndham Sun Moon Lake 4.5★ (2,755) — upscale with hot-spring baths; Ming Yue Hu Hotel 4.6★ (1,432) and 湖悦景觀旅店 4.4★ (1,027) — front-row lake views; 日月潭水漾 4.5★ (1,509); Zhen House 珍棧民宿 4.8★ (795) — small B&B. Ask for parking.',
+      note: 'Lake-view B&B in Ita Thao village, a short walk from the pier and the night street. Ask about parking when you arrive; if there is none, the Ita Thao Zhongzheng car park is close by. The map pin is approximate: the 📍 Map button finds the B&B by name.',
     },
   },
   // ── Day 5 ──
