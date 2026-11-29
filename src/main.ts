@@ -205,7 +205,23 @@ function imagesHtml(s: Stop) {
 function droneHtml(map?: string, long = false) {
   const d = map ? DRONE[map] : undefined;
   if (!d) return '';
-  return `<div class="drone is-${d.status}"><strong>${esc(DRONE_LABEL[d.status])}</strong>${long ? ` — ${esc(d.note)}` : ''}</div>`;
+  const n = d.refs?.length ?? 0;
+  return `<div class="drone is-${d.status}"><strong>${esc(DRONE_LABEL[d.status])}</strong>${long ? ` — ${esc(d.note)}` : n ? ` · 📹 ${t(`${n} drone videos in About`, `${n} filmări cu drona în Detalii`)}` : ''}</div>`;
+}
+
+/** Thumbnails of other people's drone videos from the spot (opens on YouTube) */
+function droneRefsHtml(map?: string) {
+  const refs = map ? DRONE[map]?.refs : undefined;
+  if (!refs?.length) return '';
+  return `<h4 class="refs-title">📹 ${t('What others filmed here with a drone', 'Ce au filmat alții aici cu drona')}</h4>
+    <div class="drone-refs">${refs
+      .map(
+        (r) => `<a class="drone-ref" href="https://www.youtube.com/watch?v=${r.yt}" target="_blank" rel="noopener">
+        <span class="thumb"><img src="https://i.ytimg.com/vi/${r.yt}/hqdefault.jpg" alt="" loading="lazy" /><span class="play">▶</span></span>
+        <span class="ref-title">${escRaw(r.title)}</span><span class="ref-src">YouTube ↗</span></a>`,
+      )
+      .join('')}</div>
+    <div class="about-note">${t('Videos by other YouTube creators, shown for reference. Rules may have changed since they were filmed.', 'Filmări ale altor creatori de pe YouTube, doar ca referință. Regulile s-ar putea să se fi schimbat de atunci.')}</div>`;
 }
 
 function parkNav(at: L.LatLngTuple) {
@@ -310,7 +326,7 @@ function aboutView(date: string, i: number) {
         DRONE[s.map ?? '']!.status !== 'no'
           ? `<div class="stop-actions"><a class="btn" href="https://drone.caa.gov.tw/" target="_blank" rel="noopener">🗺️ ${t('Open the CAA drone map ↗', 'Deschide harta de drone CAA ↗')}</a></div>`
           : ''
-      }<div class="about-note">${t(`Checked ${DRONE_CHECKED}. Always check the CAA drone map on the day — see Tips → Drone rules.`, `Verificat ${DRONE_CHECKED}. Verificați mereu harta de drone CAA în ziua respectivă — vezi Sfaturi → Reguli pentru dronă.`)}</div>` : ''}
+      }${droneRefsHtml(s.map)}<div class="about-note">${t(`Checked ${DRONE_CHECKED}. Always check the CAA drone map on the day — see Tips → Drone rules.`, `Verificat ${DRONE_CHECKED}. Verificați mereu harta de drone CAA în ziua respectivă — vezi Sfaturi → Reguli pentru dronă.`)}</div>` : ''}
       ${PARKING[s.map ?? ''] ? `<h3>${t('Parking', 'Parcare')}</h3>${parkingHtml(s.map, true)}<div class="about-note">${t(`Car park found ${PARKING_CHECKED}. Prices marked “about” are typical rates: check the sign at the gate. See Tips → Parking.`, `Parcare găsită ${PARKING_CHECKED}. Prețurile marcate „≈” sunt tarife obișnuite: verificați panoul de la intrare. Vezi Sfaturi → Parcare.`)}</div>` : ''}
       <h3>${t('In your plan', 'În planul vostru')}</h3>
       <p>${esc(s.details)}</p>
