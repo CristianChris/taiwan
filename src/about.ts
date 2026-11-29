@@ -57,6 +57,10 @@ export const about: Record<string, About> = {
     about:
       'A family stall in Taichung’s Second Market selling braised pork rice for over 60 years, famous as a late-night spot: it opens in the late afternoon (about 16:00) and runs into the night. Classic order: braised pork rice, braised egg, a fish-ball or meatball soup and blanched greens. Stall 98, No. 85, Sec. 2, Sanmin Rd.',
   },
+  '澄石享自在': {
+    name: '澄石享自在 (Beitun, Taichung)',
+    about: 'A restaurant in the hills of Beitun District, east Taichung, at 東山路二段民興巷207-5號, Mingde Village. We stopped here for lunch on 29 Nov 2026 and loved it.',
+  },
   'Dragon Valley Hotel': {
     name: 'Dragon Valley Hotel & Paradise (龍谷大飯店)',
     q: 'Dragon Valley Hotel Guguan',

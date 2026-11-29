@@ -154,8 +154,8 @@ export const daysV2: Day[] = [
     title: 'Chiayi City → Shizhuo tea trails & sunset',
     area: 'Guguan → Chiayi City → Shizhuo / Leye tea country (≈1,300 m)',
     summary:
-      "Drive south to Chiayi for turkey rice and the Japanese-era timber district (Hinoki Village, Beimen station of the Alishan railway). In the afternoon climb Highway 18 into the tea country around Shizhuo, check in at Tea Cloud Guest House (茶雲居) and walk the tea trails for a panoramic sunset over the tea terraces.",
-    heads_up: '≈3h30 of driving in total. Fill the tank in Chiayi — few petrol stations up in the mountains. Sunset ≈17:10; be on the trail by 16:30.',
+      "Lunch at 澄石享自在 in Beitun, Taichung, then south to Chiayi for a quick look at the Japanese-era timber district (Hinoki Village, Beimen station of the Alishan railway). In the afternoon climb Highway 18 into the tea country around Shizhuo, check in at Tea Cloud Guest House (茶雲居) and walk the tea trails for a panoramic sunset over the tea terraces.",
+    heads_up: 'Lunch ran long in Taichung (a great find), so the Chiayi part is short today: leave Beitun by ≈13:30, spend ≈30 min in Chiayi, and leave Chiayi by 15:30 to reach the tea trails before sunset (≈17:10). Running late? Skip Chiayi and drive straight up (Freeway 3 → Zhongpu → Hwy 18, ≈2h). Fill the tank before the mountains.',
     stops: [
       {
         time: '07:30',
@@ -165,16 +165,27 @@ export const daysV2: Day[] = [
         at: [24.2031684, 121.0044866],
       },
       {
-        time: '11:45',
-        title: 'Lunch: Chiayi turkey rice (火雞肉飯)',
+        time: '12:15',
+        title: 'Lunch: 澄石享自在 (Beitun, Taichung)',
         details:
-          "Chiayi's signature dish — shredded turkey over rice with fried shallots. Try the famous shops around the central fountain roundabout and Wenhua Road (e.g. 噴水雞肉飯).",
-        map: 'Wenhua Road Night Market Chiayi',
-        at: [23.479, 120.4495],
-        getThere: { mode: 'car', how: 'Hwy 8 → Freeway 4 → Freeway 1 or 3 south → Chiayi', duration: '≈2h20 (≈155 km)', from: 'Dragon Valley Hotel', to: 'Chiayi Station' },
+          'Our own find on the way down from Guguan, and very good: a restaurant in the hills of Beitun, east Taichung. Address: 東山路二段民興巷207-5號, Mingde Village, Beitun District, Taichung.',
+        map: '澄石享自在',
+        at: [24.188, 120.765],
+        tips: ['Loved it on 29 Nov 2026 — worth coming back to.'],
+        getThere: { mode: 'car', how: 'Hwy 8 west → Dongshi → Dongshan Rd (Hwy 129) into Beitun', duration: '≈1h15', from: 'Dragon Valley Hotel', to: '澄石享自在' },
       },
       {
-        time: '12:45',
+        time: '15:00',
+        title: 'Chiayi turkey rice (火雞肉飯) as a snack',
+        details:
+          "Chiayi's signature dish — shredded turkey over rice with fried shallots. After the big lunch, share a small bowl (or take it to go) at the shops around the central fountain roundabout and Wenhua Road (e.g. 噴水雞肉飯).",
+        map: 'Wenhua Road Night Market Chiayi',
+        at: [23.479, 120.4495],
+        optional: true,
+        getThere: { mode: 'car', how: 'Freeway 3 or Freeway 1 south → Chiayi', duration: '≈1h30 (≈110 km)', from: '澄石享自在', to: 'Chiayi Station' },
+      },
+      {
+        time: '15:10',
         title: 'Hinoki Village (檜意森活村)',
         details:
           'A restored Japanese-era timber village of 28 cypress-wood houses — shops, cafés and small exhibitions about the Alishan logging days. Free to walk.',
@@ -183,7 +194,7 @@ export const daysV2: Day[] = [
         getThere: { mode: 'car', how: 'Drive across town', duration: '≈10 min' },
       },
       {
-        time: '13:30',
+        time: '15:25',
         title: 'Beimen Station (北門車站)',
         details: 'The 1912 cypress-wood station of the Alishan Forest Railway, right next to Hinoki Village. Old trains on display.',
         map: '阿里山森林鐵路北門車站',
@@ -191,16 +202,16 @@ export const daysV2: Day[] = [
         getThere: { mode: 'walk', how: 'Walk from Hinoki Village', duration: '≈5 min' },
       },
       {
-        time: '14:00',
+        time: '15:30',
         title: 'Chiayi Art Museum or Sun-Shooting Tower',
         details:
-          'Optional: the Chiayi Art Museum (a 1936 tobacco office turned into a bright gallery and café) or the Sun-Shooting Tower in Chiayi Park (lift to the top for city views). Leave Chiayi by 14:45.',
+          'Probably skip today: only if you are ahead of time. The Chiayi Art Museum (a 1936 tobacco office turned into a bright gallery and café) or the Sun-Shooting Tower in Chiayi Park (lift to the top for city views).',
         map: '嘉義市立美術館',
         at: [23.4768, 120.4407],
         optional: true,
       },
       {
-        time: '16:00',
+        time: '16:45',
         title: 'Check in at Tea Cloud Guest House (茶雲居)',
         details: 'Up Highway 18 into the tea country. Check-in is from 15:00 (until 22:00). Drop the bags, park in the free guest car park and head straight out to the tea trails.',
         map: '茶雲居 Tea Cloud Guest House',
@@ -209,7 +220,7 @@ export const daysV2: Day[] = [
         getThere: { mode: 'car', how: 'Hwy 159 → Hwy 18 (Alishan Hwy) east → Shizhuo', duration: '≈1h15 (≈50 km)', from: 'Chiayi Station', to: '茶雲居 Tea Cloud Guest House' },
       },
       {
-        time: '16:30',
+        time: '17:00',
         title: 'Shizhuo tea trails & sunset (霧之道 · 茶之道)',
         details:
           'A network of short trails close to the guest house: the Mist Trail through cedar forest, and the Tea Trail between tea terraces with wide views over the mountains. Sunset ≈17:10 over the tea fields; clouds often roll in below you.',

@@ -76,20 +76,39 @@
     ]
   },
   {
-    "id": "guguan-chiayi",
+    "id": "guguan-beitun",
     "day": "2026-11-29",
-    "label": "Guguan → Chiayi City",
+    "label": "Guguan → Beitun lunch (澄石享自在)",
     "from": [
       24.2031684,
       121.0044866
     ],
     "to": [
+      24.188,
+      120.765
+    ],
+    "roads": "Hwy 8 west → Dongshi → Dongshan Rd",
+    "km": 45,
+    "time": "≈1h15",
+    "versions": [
+      "v2"
+    ]
+  },
+  {
+    "id": "beitun-chiayi",
+    "day": "2026-11-29",
+    "label": "Beitun → Chiayi City",
+    "from": [
+      24.188,
+      120.765
+    ],
+    "to": [
       23.479,
       120.4495
     ],
-    "roads": "Hwy 8 → Freeway 4 → Freeway 3 or 1 south",
-    "km": 155,
-    "time": "≈2h20",
+    "roads": "Freeway 3 or Freeway 1 south",
+    "km": 110,
+    "time": "≈1h30",
     "versions": [
       "v2"
     ]

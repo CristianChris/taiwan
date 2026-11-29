@@ -68,6 +68,13 @@ export const PARKING: Record<string, Parking> = {
     pay: CASH,
     note: 'Walk about 10 minutes up to the bridge viewpoint.',
   },
+  '澄石享自在': {
+    name: 'Restaurant parking (ask the staff)',
+    at: [24.188, 120.765],
+    price: 'Usually free for customers',
+    pay: 'Nothing to pay.',
+    note: 'Map pin is approximate: use the 📍 Map link on the stop.',
+  },
   '台中第二市場': SECOND_MARKET,
   '李海魯肉飯 第二市場創始店': { ...SECOND_MARKET, note: 'The stall is inside the Second Market, 2 minutes’ walk.' },
   '宮原眼科': { ...SECOND_MARKET, note: 'Same car park as the Second Market: walk about 10 minutes.' },

@@ -32,6 +32,7 @@ export const DRONE: Record<string, { status: DroneStatus; note: string; refs?: D
   '勝興車站': { status: 'ok', note: 'Hills and the old railway — a lovely aerial shot. Fly from outside the crowded station area and stay 30 m from people and the tracks. Check the CAA map first.' , refs: [{ yt: 'JdfeBo7yJcg', title: '空中攝影 勝興車站 龍騰斷橋 (aerial)' }, { yt: '21dFCOzenpM', title: '龍騰斷橋、勝興車站！空拍好美' }] },
   '龍騰斷橋': { status: 'ok', note: 'The classic drone shot of the broken brick piers in the valley. Popular — take off away from visitors and never fly over them.' , refs: [{ yt: 'gUVdkKrHgWo', title: '[空拍] 三義 龍騰斷橋 · Mavic Mini' }, { yt: 'cXQfqvUcnAI', title: '龍騰斷橋遺址（北、南斷橋）｜空拍' }, { yt: 'o-kTfv627rg', title: '龍騰斷橋空拍' }] },
   '舊山線鐵道自行車': { status: 'no', note: 'Don’t fly over the rail-bike riders.' },
+  '澄石享自在': { status: 'check', note: 'Hills outside the city, but Taichung airport zones and nearby homes: check the CAA map first and ask the restaurant.' },
   '台中第二市場': { status: 'no', note: 'Dense city centre and crowds.' },
   '李海魯肉飯 第二市場創始店': { status: 'no', note: 'Dense city centre and crowds.' },
   '宮原眼科': { status: 'no', note: 'Central Taichung, crowds.' },
