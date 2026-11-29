@@ -176,39 +176,20 @@ export const daysV2: Day[] = [
       },
       {
         time: '15:00',
-        title: 'Chiayi turkey rice (火雞肉飯) as a snack',
-        details:
-          "Chiayi's signature dish — shredded turkey over rice with fried shallots. After the big lunch, share a small bowl (or take it to go) at the shops around the central fountain roundabout and Wenhua Road (e.g. 噴水雞肉飯).",
-        map: 'Wenhua Road Night Market Chiayi',
-        at: [23.479, 120.4495],
-        optional: true,
-        getThere: { mode: 'car', how: 'Freeway 3 or Freeway 1 south → Chiayi', duration: '≈1h30 (≈110 km)', from: '澄石享自在', to: 'Chiayi Station' },
-      },
-      {
-        time: '15:10',
         title: 'Hinoki Village (檜意森活村)',
         details:
           'A restored Japanese-era timber village of 28 cypress-wood houses — shops, cafés and small exhibitions about the Alishan logging days. Free to walk.',
         map: '檜意森活村',
         at: [23.4851, 120.4552],
-        getThere: { mode: 'car', how: 'Drive across town', duration: '≈10 min' },
+        getThere: { mode: 'car', how: 'Freeway 3 or Freeway 1 south → Chiayi', duration: '≈1h30 (≈110 km)', from: '澄石享自在', to: '檜意森活村' },
       },
       {
-        time: '15:25',
+        time: '15:20',
         title: 'Beimen Station (北門車站)',
         details: 'The 1912 cypress-wood station of the Alishan Forest Railway, right next to Hinoki Village. Old trains on display.',
         map: '阿里山森林鐵路北門車站',
         at: [23.4881, 120.4542],
         getThere: { mode: 'walk', how: 'Walk from Hinoki Village', duration: '≈5 min' },
-      },
-      {
-        time: '15:30',
-        title: 'Chiayi Art Museum or Sun-Shooting Tower',
-        details:
-          'Probably skip today: only if you are ahead of time. The Chiayi Art Museum (a 1936 tobacco office turned into a bright gallery and café) or the Sun-Shooting Tower in Chiayi Park (lift to the top for city views).',
-        map: '嘉義市立美術館',
-        at: [23.4768, 120.4407],
-        optional: true,
       },
       {
         time: '16:45',
@@ -238,8 +219,7 @@ export const daysV2: Day[] = [
     ],
     alternatives: [
       'Want the classic sea-of-clouds sunset? Eryanping Trail (二延平步道, 4.5★) is ≈25 min back down Hwy 18 — a 30 min climb to a famous sunset platform.',
-      'Running late from Chiayi? Skip the museum and go straight up after Beimen station.',
-    ],
+          ],
     stay: {
       name: 'Tea Cloud Guest House (茶雲居)',
       map: '茶雲居 Tea Cloud Guest House',
