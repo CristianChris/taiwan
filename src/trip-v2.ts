@@ -27,7 +27,7 @@ export const daysV2: Day[] = [
     title: 'Old Mountain Line → Taichung → Guguan hot springs',
     area: 'Taoyuan · Sanyi (Old Mountain Line) · Taichung · Guguan',
     summary:
-      'Pick up the car at 07:30 and drive south to the Old Mountain Line: Shengxing station and the Longteng broken bridge. Then Taichung: Miyahara and Taichung Park, and an early dinner at Li Hai braised pork rice in the Second Market when it opens at 16:00. Up into the mountains to Guguan, check in at Dragon Valley Hotel around 17:50, then walk the hot-spring street and soak in the hot springs.',
+      'Pick up the car at 07:30 and drive south to the Old Mountain Line and take a train ride at Shengxing station. Then Taichung: Miyahara and Taichung Park, and an early dinner at Li Hai braised pork rice in the Second Market when it opens at 16:00. Up into the mountains to Guguan, check in at Dragon Valley Hotel around 17:50, then walk the hot-spring street and soak in the hot springs.',
     heads_up:
       'Long first day after a red-eye: ≈4 h of driving in total. Sleep on the plane, swap drivers if you both have an IDP, and keep Taichung short if you are tired. Sunset is ≈17:10, so the last mountain drive is in the dusk — take it slowly.',
     stops: [
@@ -65,21 +65,12 @@ export const daysV2: Day[] = [
       },
       {
         time: '09:30',
-        title: 'Shengxing Station (勝興車站)',
+        title: 'Train ride at Shengxing Station (勝興車站)',
         details:
-          "The highest station on Taiwan's old western mountain line (1903–1998), a wooden Japanese-era station with the old tunnel and tracks you can walk along, plus a little old street with Hakka snacks (lei cha, mochi). 45–60 min.",
+          "We took a train ride at Shengxing, the highest station on Taiwan's old western mountain line (1903–1998): a wooden Japanese-era station with the old tunnel and tracks, plus a little old street with Hakka snacks (lei cha, mochi).",
         map: '勝興車站',
         at: [24.3881, 120.782],
         getThere: { mode: 'car', how: 'Freeway 1 / Freeway 3 south → Sanyi exit → Miaoli 49', duration: '≈1h20 (≈100 km)', from: IWS, to: '勝興車站' },
-      },
-      {
-        time: '11:15',
-        title: 'Longteng Broken Bridge (龍騰斷橋)',
-        details:
-          'The red-brick piers of the 1907 Yutengping railway bridge, broken by the 1935 earthquake — the most photographed sight on the line. 30–45 min.',
-        map: '龍騰斷橋',
-        at: [24.3585, 120.774],
-        getThere: { mode: 'car', how: 'Miaoli 49 / 130 south', duration: '≈15 min', from: '勝興車站', to: '龍騰斷橋' },
       },
       {
         time: '12:45',
@@ -88,7 +79,7 @@ export const daysV2: Day[] = [
           'Snack lunch around Miyahara (a 1927 eye clinic turned ice-cream and pineapple-cake shop) and the lake pavilion in Taichung Park next door. Keep it light: the big meal is Li Hai braised pork rice at 16:00. Park at the Second Market car park and walk 10 minutes.',
         map: '宮原眼科',
         at: [24.1378, 120.6836],
-        getThere: { mode: 'car', how: 'Freeway 1 south → Taichung', duration: '≈50 min', from: '龍騰斷橋', to: '宮原眼科' },
+        getThere: { mode: 'car', how: 'Freeway 1 south → Taichung', duration: '≈50 min', from: '勝興車站', to: '宮原眼科' },
       },
       {
         time: '14:15',

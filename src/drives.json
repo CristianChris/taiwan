@@ -19,38 +19,19 @@
     ]
   },
   {
-    "id": "shengxing-longteng",
+    "id": "shengxing-taichung",
     "day": "2026-11-28",
-    "label": "Shengxing → Longteng Broken Bridge",
+    "label": "Shengxing → Taichung (Miyahara)",
     "from": [
       24.3881,
       120.782
-    ],
-    "to": [
-      24.3585,
-      120.774
-    ],
-    "roads": "Miaoli 49 / 130 south",
-    "km": 6,
-    "time": "≈15 min",
-    "versions": [
-      "v2"
-    ]
-  },
-  {
-    "id": "longteng-taichung",
-    "day": "2026-11-28",
-    "label": "Longteng → Taichung (Miyahara)",
-    "from": [
-      24.3585,
-      120.774
     ],
     "to": [
       24.1378,
       120.6836
     ],
     "roads": "Freeway 1 south → Taichung",
-    "km": 40,
+    "km": 45,
     "time": "≈50 min",
     "versions": [
       "v2"
