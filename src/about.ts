@@ -286,6 +286,18 @@ export const about: Record<string, About> = {
       "Alishan's classic sunrise spot at about 2,450 m, facing Yushan (Jade Mountain), Taiwan's highest peak. On good days the sun rises over a sea of clouds. Reach it on the early sunrise train or by walking up the trail.",
     good: ['The sunrise train timetable is posted the evening before at the station and hotels.', 'Very cold before dawn — bring a jacket, hat and gloves.'],
   },
+  '十字鳴心咖啡': {
+    name: 'Ming Xin Coffee (十字鳴心咖啡)',
+    about: 'A small café next to Shizilu station (十字路車站) on the Alishan Forest Railway, with outdoor seats beside the tracks. Address: 阿里山鄉十字路4號. No reservations.',
+  },
+  '89.5K觀景台 阿里山': {
+    name: '89.5K viewpoint (台18線 89.5K觀景台)',
+    about: 'A roadside viewpoint at km 89.5 on Hwy 18, just below the Alishan gate. Popular for sunset over the western ridges and the sea of clouds.',
+  },
+  '山賓餐廳 阿里山': {
+    name: 'Shan Bin Restaurant (山賓餐廳)',
+    about: 'Restaurant inside the Alishan Forest Recreation Area. Known for its stone hot pot (石頭火鍋); also honey pork ribs, stir-fried wild boar and mountain vegetables.',
+  },
   'Alishan Station': {
     name: 'Alishan Station (阿里山車站)',
     q: 'Alishan Train Station',

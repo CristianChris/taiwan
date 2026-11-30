@@ -216,12 +216,12 @@ export const daysV2: Day[] = [
   // ── Day 3 ──
   {
     date: '2026-11-30',
-    title: 'Ajang Home 23 → YUYUPAS → Fenqihu → Alishan',
+    title: 'Ajang Home 23 → YUYUPAS → Fenqihu → 89.5K sunset → Alishan',
     area: 'Shizhuo / Leye → Fenqihu → Alishan Forest Recreation Area (≈2,200 m)',
     summary:
-      'Coffee and tea-garden views at Ajang Home 23, then the YUYUPAS Tsou cultural park in Leye with lunch. Early afternoon in Fenqihu (old street, a short cedar trail), then up to Alishan for the giant-tree trail, Sister Ponds and sunset at Zhaoping. Collect tomorrow’s sunrise-train ticket today.',
+      'Coffee and tea-garden views at Ajang Home 23, then the YUYUPAS Tsou cultural park in Leye with lunch. Early afternoon in Fenqihu (old street, the cedar trail), coffee at Ming Xin Coffee in Shizilu, sunset at the 89.5K viewpoint on Hwy 18, dinner at Shan Bin Restaurant in Alishan, then check in. Collect tomorrow’s sunrise-train ticket today.',
     heads_up:
-      'Collect your sunrise-train ticket today (Alishan station counter or a 7-Eleven ibon) — the train leaves before the ticket office opens. Early night: the alarm is ≈04:30.',
+      'Collect your sunrise-train ticket today (Alishan station counter or a 7-Eleven ibon) — the train leaves at 05:40, before the ticket office opens. Early night: the alarm is ≈04:45.',
     stops: [
       {
         time: '08:30',
@@ -270,44 +270,37 @@ export const daysV2: Day[] = [
         getThere: { mode: 'walk', how: 'From the old street', duration: '≈5 min' },
       },
       {
-        time: '15:15',
-        title: 'Alishan: check in, collect the sunrise-train ticket',
+        time: '14:45',
+        title: 'Ming Xin Coffee (十字鳴心咖啡)',
         details:
-          'Pay at the forest recreation area gate, drop the bags at Dengshan (room check-in is from 15:00, so leave the bags at reception if the room is not ready), and collect tomorrow’s sunrise ticket at the Alishan station counter (passport + reservation number from your confirmation).',
-        map: 'Alishan Station',
-        at: ALISHAN,
-        getThere: { mode: 'car', how: 'County Rd 169 → Hwy 18 east to the Alishan gate', duration: '≈1 h', from: 'Fenqihu Station', to: 'Alishan Forest Recreation Area' },
+          'Coffee stop on the way up, at Shizilu (十字路) on the Alishan Forest Railway: a small café right next to the station, with outdoor seats beside the tracks. No reservations.',
+        map: '十字鳴心咖啡',
+        at: [23.4975, 120.7365],
+        getThere: { mode: 'car', how: 'County Rd 169 → Hwy 18 east', duration: '≈25 min', from: 'Fenqihu Station', to: '十字鳴心咖啡' },
       },
       {
-        time: '15:45',
-        title: 'Giant Tree Cluster Trail & Shouzhen Temple',
-        details:
-          'The must-see boardwalk loop past 1,000–2,000-year-old red cypress trees (4.8★), starting near Shouzhen Temple. Allow 1–1.5 h.',
-        map: '阿里山 巨木群棧道',
-        at: [23.5167, 120.8096],
+        time: '16:30',
+        title: 'Sunset at the 89.5K viewpoint (89.5K觀景台)',
+        details: 'Roadside viewpoint at km 89.5 on Hwy 18, just below the Alishan gate, looking west over the ridges and the sea of clouds. Sunset ≈17:05.',
+        map: '89.5K觀景台 阿里山',
+        at: [23.5035, 120.7785],
+        getThere: { mode: 'car', how: 'Hwy 18 east', duration: '≈20 min', from: '十字鳴心咖啡', to: '89.5K觀景台 阿里山' },
       },
       {
-        time: '16:35',
-        title: 'Sister Ponds (姊妹潭)',
-        details: 'Two small ponds in the cypress forest at the end of the giant-trees loop.',
-        map: 'Alishan Sister Ponds',
-        at: [23.5165, 120.8076],
-        getThere: { mode: 'walk', how: 'Giant-trees loop trail', duration: '≈20 min' },
+        time: '17:45',
+        title: 'Dinner at Shan Bin Restaurant (山賓餐廳)',
+        details: 'Restaurant inside the Alishan Forest Recreation Area, known for its stone hot pot (石頭火鍋); also honey pork ribs, stir-fried wild boar and mountain vegetables.',
+        map: '山賓餐廳 阿里山',
+        at: [23.5098, 120.8028],
+        getThere: { mode: 'car', how: 'Hwy 18 → Alishan gate (pay car entry)', duration: '≈10 min', from: '89.5K觀景台 阿里山', to: '山賓餐廳 阿里山' },
       },
       {
-        time: '16:50',
-        title: 'Sunset at Zhaoping station',
-        details: 'Short walk up to Zhaoping park and station for the sunset (≈17:05), then dinner in Alishan village.',
-        map: 'Zhaoping Station Alishan',
-        at: [23.5126, 120.8053],
-        getThere: { mode: 'walk', how: 'Walk up from the ponds', duration: '≈15 min' },
-      },
-      {
-        time: '18:00',
-        title: 'Dinner in Alishan village & early night',
-        details: 'Hot pot or mountain vegetables at the village food court; buy breakfast snacks at the 7-Eleven for the early train.',
-        map: 'Alishan Station',
-        at: ALISHAN,
+        time: '19:00',
+        title: 'Check in at Dengshan & early night',
+        details: 'Check in at the Ali-Shan Dengshan Hotel after dinner. If you have not got the sunrise-train ticket yet, print it at the 7-Eleven ibon in the village (or the station counter if it is still open). Buy breakfast snacks for the train, set the alarm for ≈04:45 (train 05:40).',
+        map: 'Ali-Shan Dengshan Hotel',
+        at: [23.5116, 120.8033],
+        getThere: { mode: 'walk', how: 'Through Alishan village', duration: '≈5 min' },
       },
     ],
     alternatives: [
@@ -325,13 +318,13 @@ export const daysV2: Day[] = [
     summary:
       'Sunrise train to Zhushan (booked), walk back down the forest trail, then a nap before the 11:00 check-out. Drive to Sun Moon Lake, check in at Ita Thao, optionally ride the ropeway (it is closed tomorrow), watch the sunset at the pier and eat at the Ita Thao night street.',
     heads_up:
-      'Alarm ≈04:30 and near-freezing at sunrise — all your layers. Optional ropeway: it closes on the first Wednesday of the month (tomorrow), so today is the only chance (last tickets 15:30 on weekdays). ≈3 h mountain drive: check road status (1968 app) before leaving.',
+      'Train 05:40: alarm ≈04:45 and near-freezing at sunrise — all your layers. Optional ropeway: it closes on the first Wednesday of the month (tomorrow), so today is the only chance (last tickets 15:30 on weekdays). ≈3 h mountain drive: check road status (1968 app) before leaving.',
     stops: [
       {
-        time: '≈05:00',
+        time: '05:40',
         title: 'Sunrise train to Zhushan (祝山)',
         details:
-          'Booked: one-way Zhushan line from Alishan station (≈25 min) — reservation number on your confirmation. The departure time is set by the sunrise and posted the day before; be at the station ≈20 min early. Sunrise ≈06:25 over the sea of clouds and Jade Mountain.',
+          'Booked: the train leaves Alishan station at 05:40 (one way on the Zhushan line, ≈25 min) — reservation number on your confirmation. Leave the hotel ≈05:15 and be at the station by ≈05:20. Sunrise ≈06:25 over the sea of clouds and Jade Mountain.',
         map: 'Zhushan Sunrise Viewing Platform',
         at: [23.5088, 120.8174],
         booked: true,

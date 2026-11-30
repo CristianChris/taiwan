@@ -60,6 +60,7 @@ export const DRONE: Record<string, { status: DroneStatus; note: string; refs?: D
     status: 'check',
     note: 'Inside a national forest recreation area. We could not confirm the rule, so assume you need permission: ask at the visitor centre or the forestry office before flying.',
   },
+  '89.5K觀景台 阿里山': { status: 'check', note: 'Roadside viewpoint just outside the Alishan recreation area. Check the CAA map first, take off away from the road and the people at the viewpoint.' },
   'Alishan Sister Ponds': { status: 'check', note: 'Inside the forest recreation area — ask first (see Alishan).' },
   'Zhaoping Station Alishan': { status: 'check', note: 'Inside the forest recreation area — ask first.' },
   'Zhushan Sunrise Viewing Platform': {
