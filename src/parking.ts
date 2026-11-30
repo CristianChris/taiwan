@@ -138,6 +138,13 @@ export const PARKING: Record<string, Parking> = {
     pay: 'Call ahead: parking is limited.',
     note: 'Map pin is approximate: use the 📍 Map link on the stop.',
   },
+  '優遊吧斯鄒族文化部落 YUYUPAS': {
+    name: 'YUYUPAS car park',
+    at: [23.4567, 120.7108],
+    price: 'Usually free for visitors',
+    pay: 'Nothing to pay (the park entry is paid at the gate).',
+    note: 'Map pin is approximate: use the 📍 Map link on the stop.',
+  },
   'Ita Thao Pier': ITA_THAO,
   'Ita Thao Night Market': ITA_THAO,
   'Sun Moon Lake Ropeway': {

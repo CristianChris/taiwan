@@ -65,6 +65,10 @@ export const about: Record<string, About> = {
     name: 'Ajang Home 23 coffee (阿將的家23咖啡館)',
     about: 'A café run by a Tsou family in stone houses among the Leye tea gardens (四鄰129-6號, Leye Village, Alishan). Known for the tea-garden views, Alishan oolong, cold-brew and siphon coffee and black-sugar rice pancakes. No full meals. Entry NT$290 per person, waived with a drink; queue tickets, no reservations; 1.5-hour limit.',
   },
+  '優遊吧斯鄒族文化部落 YUYUPAS': {
+    name: 'YUYUPAS Tsou Cultural Park (優遊吧斯鄒族文化部落)',
+    about: 'A cultural park of the Tsou, the Indigenous people of the Alishan mountains, in Leye village on County Road 169. Tea gardens and viewpoints, Tsou song-and-dance performances, crafts, a coffee shop and a restaurant with Tsou-style food.',
+  },
   'Dragon Valley Hotel': {
     name: 'Dragon Valley Hotel & Paradise (龍谷大飯店)',
     q: 'Dragon Valley Hotel Guguan',
