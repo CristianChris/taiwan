@@ -298,6 +298,10 @@ export const about: Record<string, About> = {
     name: 'Shan Bin Restaurant (山賓餐廳)',
     about: 'Restaurant inside the Alishan Forest Recreation Area. Known for its stone hot pot (石頭火鍋); also honey pork ribs, stir-fried wild boar and mountain vegetables.',
   },
+  '日月茶行 伊達邵': {
+    name: '日月茶行 (Sun Moon Lake tea shop, Ita Thao)',
+    about: 'A Sun Moon Lake black-tea shop in Ita Thao, with tea tasting and tea to buy. Ita Thao is its only branch; its drinks are sold under the name 開更號.',
+  },
   'Alishan Station': {
     name: 'Alishan Station (阿里山車站)',
     q: 'Alishan Train Station',

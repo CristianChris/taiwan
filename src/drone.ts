@@ -84,6 +84,7 @@ export const DRONE: Record<string, { status: DroneStatus; note: string; refs?: D
   '阿將的家23咖啡館': { status: 'no', note: 'The café does not allow drones.' },
   '優遊吧斯鄒族文化部落 YUYUPAS': { status: 'check', note: 'Private cultural park with visitors and shows: ask at the entrance before flying, and never over the crowds.' },
   'Ita Thao Pier': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
+  '日月茶行 伊達邵': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
   'Ita Thao Night Market': { status: 'no', note: 'Ita Thao is one of Sun Moon Lake’s no-drone areas.' },
 };
 

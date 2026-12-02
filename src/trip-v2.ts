@@ -419,7 +419,7 @@ export const daysV2: Day[] = [
     title: 'Lake morning → Taipei: return the car, old town & Shilin → fly home',
     area: 'Sun Moon Lake → Taipei Main Station · Dadaocheng · Shilin → Taoyuan Airport',
     summary:
-      'Boat across the lake in the morning, then drive to Taipei Main Station, return the car, leave the bags in the station lockers and explore Taipei by MRT: Dadaocheng and Dihua Street, sunset at the wharf, dinner at Shilin Night Market. Back to Taipei Main for the bags and the Airport MRT to Terminal 1.',
+      'Tea tasting at 日月茶行 in Ita Thao in the morning, then drive to Taipei Main Station, return the car, leave the bags in the station lockers and explore Taipei by MRT: Dadaocheng and Dihua Street, sunset at the wharf, dinner at Shilin Night Market. Back to Taipei Main for the bags and the Airport MRT to Terminal 1.',
     heads_up:
       'Leave the lake by 12:00 — freeway traffic into Taipei can add 30–60 min. Confirm with IWS where and until when you can drop the car at Taipei Main Station. Be on the Airport MRT by ≈19:30 for the 23:20 flight.',
     stops: [
@@ -432,12 +432,12 @@ export const daysV2: Day[] = [
       },
       {
         time: '09:00',
-        title: 'Lake boat: Ita Thao → Xuanguang Temple → Shuishe',
+        title: 'Tea tasting at 日月茶行 (Ita Thao)',
         details:
-          'Hop-on boat pass (≈NT$300): Xuanguang Temple (Ah Po tea eggs) and Shuishe, then back to Ita Thao. ≈2 h with stops. The ropeway is closed today (first Wednesday of the month).',
-        map: 'Xuanguang Temple',
-        at: [23.8494, 120.9225],
-        getThere: { mode: 'boat', how: 'Hop-on boat between the three piers', duration: '≈10–15 min per hop', cost: '≈NT$300 pp' },
+          'We skipped the lake boat and went for tea tasting at 日月茶行, a Sun Moon Lake black-tea shop whose only branch is in Ita Thao (its drinks go by the name 開更號), and bought some tea to take home.',
+        map: '日月茶行 伊達邵',
+        at: [23.8487, 120.9347],
+        getThere: { mode: 'walk', how: 'Through Ita Thao', duration: '≈5 min' },
       },
       {
         time: '11:15',

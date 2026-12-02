@@ -162,6 +162,7 @@ export const PARKING: Record<string, Parking> = {
   },
   'Ita Thao Pier': ITA_THAO,
   'Ita Thao Night Market': ITA_THAO,
+  '日月茶行 伊達邵': ITA_THAO,
   'Sun Moon Lake Ropeway': {
     name: 'Ropeway station car park (日月潭纜車站停車場)',
     at: [23.8515673, 120.9354853],
