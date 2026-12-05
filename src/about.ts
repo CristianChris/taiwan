@@ -302,6 +302,10 @@ export const about: Record<string, About> = {
     name: '日月茶行 (Sun Moon Lake tea shop, Ita Thao)',
     about: 'A Sun Moon Lake black-tea shop in Ita Thao, with tea tasting and tea to buy. Ita Thao is its only branch; its drinks are sold under the name 開更號.',
   },
+  '台灣惠蓀咖啡 品牌館': {
+    name: 'HUISUN COFFEE brand store (台灣惠蓀咖啡 品牌館)',
+    about: 'The brand café of Huisun coffee in Puli, Nantou. The beans come from the Huisun forest farm in the mountains nearby; the café serves coffee, light meals and desserts in a forest-style building.',
+  },
   'Alishan Station': {
     name: 'Alishan Station (阿里山車站)',
     q: 'Alishan Train Station',

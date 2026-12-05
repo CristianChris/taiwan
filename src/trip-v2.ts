@@ -416,10 +416,10 @@ export const daysV2: Day[] = [
   // ── Day 5 ──
   {
     date: '2026-12-02',
-    title: 'Lake morning → Taipei: return the car, old town & Shilin → fly home',
-    area: 'Sun Moon Lake → Taipei Main Station · Dadaocheng · Shilin → Taoyuan Airport',
+    title: 'Lake morning → Taipei: return the car, Dihua & Ningxia → fly home',
+    area: 'Sun Moon Lake → Puli → Taipei Main Station · Dihua Street · Ningxia → Taoyuan Airport',
     summary:
-      'Tea tasting at 日月茶行 in Ita Thao in the morning, then drive to Taipei Main Station, return the car, leave the bags in the station lockers and explore Taipei by MRT: Dadaocheng and Dihua Street, sunset at the wharf, dinner at Shilin Night Market. Back to Taipei Main for the bags and the Airport MRT to Terminal 1.',
+'Tea tasting at 日月茶行 in Ita Thao, Wenwu Temple, then lunch at HUISUN COFFEE in Puli. Drove to Taipei Main Station and returned the car at 16:15, left the luggage, walked Dihua Old Street and had dinner at Ningxia Night Market, then took the train to the airport.',
     heads_up:
       'Leave the lake by 12:00 — freeway traffic into Taipei can add 30–60 min. Confirm with IWS where and until when you can drop the car at Taipei Main Station. Be on the Airport MRT by ≈19:30 for the 23:20 flight.',
     stops: [
@@ -440,34 +440,39 @@ export const daysV2: Day[] = [
         getThere: { mode: 'walk', how: 'Through Ita Thao', duration: '≈5 min' },
       },
       {
-        time: '11:15',
+        time: '11:00',
         title: 'Wenwu Temple viewpoint',
         details: 'Big temple on the north shore with a famous lake view from the top terrace (4.7★). On the drive out.',
         map: '文武廟 日月潭',
         at: [23.87, 120.9276],
-        optional: true,
       },
       {
-        time: '11:45',
-        title: 'Drive to Taipei',
-        details: 'Lunch at a freeway service area on the way (e.g. Xihu or Guanxi). Refuel near Taipei before returning the car.',
+        time: '12:15',
+        title: 'Lunch at HUISUN COFFEE brand store (台灣惠蓀咖啡 品牌館)',
+        details: 'Lunch in Puli on the way north: the brand café of Huisun coffee, grown on the Huisun forest farm in Nantou, in a forest-style building with coffee, light meals and desserts.',
+        map: '台灣惠蓀咖啡 品牌館',
+        at: [23.9708, 120.9637],
+        getThere: { mode: 'car', how: 'Hwy 21 north → Puli', duration: '≈30 min', from: '文武廟 日月潭', to: '台灣惠蓀咖啡 品牌館' },
+      },
+      {
+        time: '16:15',
+        title: 'Return the car at Taipei Main Station',
+        details: 'Drove up from Puli and handed the car back to IWS at Taipei Main Station at 16:15.',
         map: 'Taipei Main Station',
         at: [25.0478, 121.517],
-        getThere: { mode: 'car', how: 'Hwy 21 → Freeway 6 → Freeway 3 north → Taipei', duration: '≈3h (≈200 km)', from: '文武廟 日月潭', to: 'Taipei Main Station' },
+        getThere: { mode: 'car', how: 'Freeway 6 → Freeway 3 north → Taipei', duration: '≈3h (≈180 km)', from: '台灣惠蓀咖啡 品牌館', to: 'Taipei Main Station' },
       },
       {
-        time: '≈14:45',
-        title: 'Return the car at Taipei Main Station, store luggage',
-        details:
-          'Drop the car with IWS at Taipei Main Station, then put the bags in the station’s coin lockers (EasyCard works) — or use the luggage service in the station. Big lockers fill up, so look around both the MRT and the train halls.',
+        time: '16:30',
+        title: 'Leave the luggage at Taipei Main Station',
+        details: 'Bags into the station lockers (or the luggage service), then out to explore with light bags.',
         map: 'Taipei Main Station',
         at: [25.0478, 121.517],
-        guess: true,
-        tips: ['Confirm the exact drop-off point (car park) with IWS before the day.', 'Take photos of the fuel gauge and the car when you hand it back.'],
+        getThere: { mode: 'walk', how: 'Into the station', duration: '≈10 min' },
       },
       {
-        time: '15:15',
-        title: 'Dadaocheng & Dihua Street',
+        time: '17:00',
+        title: 'Walk in Dihua Old Street',
         details:
           "Taipei's best-preserved old town: 19th-century shophouses, dried goods and tea shops, Xiahai City God Temple — good for souvenirs.",
         map: 'Dihua Street',
@@ -475,29 +480,20 @@ export const daysV2: Day[] = [
         getThere: { mode: 'mrt', how: 'Green line Taipei Main → Beimen (1 stop), exit 3', duration: '≈10 min', from: 'Taipei Main Station', to: 'Dihua Street' },
       },
       {
-        time: '16:45',
-        title: 'Sunset at Dadaocheng Wharf',
-        details: 'Riverside container bars and food stalls; sunset ≈17:05.',
-        map: 'Dadaocheng Wharf',
-        at: [25.0563, 121.5083],
-        getThere: { mode: 'walk', how: 'Walk west to the river', duration: '≈10 min' },
+        time: '18:30',
+        title: 'Dinner at Ningxia Night Market (寧夏夜市)',
+        details: 'Last dinner in Taiwan at one of Taipei’s most food-focused night markets: oyster omelette, taro balls, braised pork rice and grilled skewers.',
+        map: 'Ningxia Night Market',
+        at: [25.0563, 121.5155],
+        getThere: { mode: 'walk', how: 'East from Dihua Street', duration: '≈15 min', from: 'Dihua Street', to: 'Ningxia Night Market' },
       },
       {
-        time: '17:30',
-        title: 'Night market: Shilin Night Market',
-        details:
-          'Last dinner in Taiwan: giant fried chicken, oyster omelette, pepper buns and the underground food court. Get off at Jiantan station; early evening is less crowded.',
-        map: 'Shilin Night Market',
-        at: [25.088, 121.5241],
-        getThere: { mode: 'mrt', how: 'Walk to Daqiaotou, orange → red line to Jiantan (or taxi ≈15 min)', duration: '≈30 min', from: 'Dadaocheng Wharf', to: 'Jiantan Station' },
-      },
-      {
-        time: '19:00',
-        title: 'Back to Taipei Main → Airport MRT',
-        details: 'Red line Jiantan → Taipei Main (≈15 min), collect the bags, Airport MRT Express (purple) to Terminal 1 (≈35–40 min). Arrive ≈20:15.',
+        time: '20:00',
+        title: 'Back to Taipei Main → train to the airport',
+        details: 'Walk back to Taipei Main Station, collect the bags and take the Airport MRT to Terminal 1.',
         map: 'Taoyuan International Airport',
         at: [25.0797, 121.2342],
-        getThere: { mode: 'mrt', how: 'Red line → Taipei Main, then Airport MRT Express', duration: '≈15 min + ≈40 min', cost: '≈NT$160 pp', from: 'Jiantan Station', to: 'Taoyuan International Airport' },
+        getThere: { mode: 'mrt', how: 'Walk to Taipei Main, then Airport MRT Express', duration: '≈10 min + ≈40 min', cost: '≈NT$160 pp', from: 'Taipei Main Station', to: 'Taoyuan International Airport' },
       },
       {
         time: '23:20',
@@ -505,10 +501,6 @@ export const daysV2: Day[] = [
         details: 'Spend leftover NT$ at the airport or keep some for next time.',
         at: [25.0797, 121.2342],
       },
-    ],
-    alternatives: [
-      'Running late? Swap Shilin for Ningxia Night Market — 15 min walk from Dadaocheng Wharf and 10 min from Taipei Main, so you can skip the MRT ride.',
-      'Arriving in Taipei early? Add Longshan Temple and Bopiliao (blue line, 2 stops from Taipei Main) before Dadaocheng.',
     ],
   },
 ];

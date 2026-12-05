@@ -175,6 +175,13 @@ export const PARKING: Record<string, Parking> = {
     price: 'about NT$50 per entry',
     pay: CASH,
   },
+  '台灣惠蓀咖啡 品牌館': {
+    name: 'HUISUN COFFEE customer parking',
+    at: [23.9708, 120.9637],
+    price: 'Usually free for customers',
+    pay: 'Nothing to pay.',
+    note: 'Map pin is approximate: use the 📍 Map link on the stop.',
+  },
   'Taipei Main Station': {
     name: 'Taipei Main Station East underground car park (台北車站東區地下停車場)',
     at: [25.047301, 121.5198414],

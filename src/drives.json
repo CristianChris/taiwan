@@ -171,19 +171,38 @@
     ]
   },
   {
-    "id": "sml-taipei",
+    "id": "sml-puli",
     "day": "2026-12-02",
-    "label": "Sun Moon Lake → Taipei Main Station (return the car)",
+    "label": "Sun Moon Lake → Puli (HUISUN COFFEE)",
     "from": [
       23.87,
       120.9276
     ],
     "to": [
+      23.9708,
+      120.9637
+    ],
+    "roads": "Hwy 21 north",
+    "km": 25,
+    "time": "≈30 min",
+    "versions": [
+      "v2"
+    ]
+  },
+  {
+    "id": "puli-taipei",
+    "day": "2026-12-02",
+    "label": "Puli → Taipei Main Station (return the car)",
+    "from": [
+      23.9708,
+      120.9637
+    ],
+    "to": [
       25.0478,
       121.517
     ],
-    "roads": "Hwy 21 → Freeway 6 → Freeway 3 north",
-    "km": 200,
+    "roads": "Freeway 6 → Freeway 3 north",
+    "km": 180,
     "time": "≈3h",
     "versions": [
       "v2"
